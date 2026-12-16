@@ -20,7 +20,3 @@ Call createProject with a configuration tuple, for example:
 ```
 
 Read the ProjectCreated event or userProjects(creator, index) for the deployed addresses. Use getProjectCount(creator) to count projects. Approve the marketplace to spend 5000000000000000000 token base units for this example, then call mintWithTokens on the marketplace.
-
-## Limitations
-
-Educational implementation. Collected marketplace payments cannot be withdrawn. Extreme starting NFT IDs may cause arithmetic overflow during minting. Compilation, deployment size and runtime behavior of this revision have not been verified.
